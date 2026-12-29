@@ -1,0 +1,5 @@
+- [x] Github initialization
+- [x] mongoDB Atlas
+- [x] Render deployment
+- [x] Environment variables
+- [x] Git ignore
