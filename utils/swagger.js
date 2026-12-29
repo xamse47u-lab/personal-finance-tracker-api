@@ -12,6 +12,10 @@ const options = {
 
     servers: [
       {
+        url: "https://personal-finance-tracker-api-espw.onrender.com",
+        description: "Production Server",
+      },
+      {
         url: "http://localhost:4000",
         description: "Development Server",
       },
